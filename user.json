@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1774458753022,
+    "name": "Test User",
+    "address": "New Delhi, India",
+    "email": "testuser@example.com",
+    "message": "In India, groundwater levels in Punjab are critically low with extraction at 156% of annual recharge.",
+    "submittedAt": "2026-03-25T17:12:33.022Z"
+  },
+  {
+    "id": 1774458869243,
+    "name": "Manos Jyoti Gogoi",
+    "address": "assam",
+    "email": "manosjyotigogoi@gmail.com",
+    "message": "flood is the main problem in assam",
+    "submittedAt": "2026-03-25T17:14:29.243Z"
+  }
+]
